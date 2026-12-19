@@ -86,7 +86,7 @@ export default function Home() {
             {
               educationInfo.map((education, index) => (
                 <div key={index}>
-                  <h3><span className="capitalize">{institution}</span>: {education.institution}</h3>
+                  <h3 className="underline decoration-3 decoration-[var(--badge-background)]"><span className="capitalize">{institution}</span>: {education.institution}</h3>
                   <p><span className="capitalize">{degree}</span>: {education.degree}</p>
                   <p><span className="capitalize">{location}</span>: {education.location}</p>
                   <p><span className="capitalize">{duration}</span>: {education.duration}</p>
@@ -108,7 +108,7 @@ export default function Home() {
             {
               workExperienceInfo.map((we, index) => (
                 <div key={index} className="flex flex-col gap-2">
-                  <h3><span className="capitalize">{company}</span>: {we.company}</h3>
+                  <h3 className="underline decoration-3 decoration-[var(--badge-background)]"><span className="capitalize">{company}</span>: {we.company}</h3>
                   <p><span className="capitalize">{role}</span>: {we.role}</p>
                   <p><span className="capitalize">{location}</span>: {we.location}</p>
                   <p><span className="capitalize">{duration}</span>: {we.duration}</p>
@@ -135,12 +135,12 @@ export default function Home() {
 
         <section>
           <article>
-            <p className="text-lg font-semibold underline">Proyectos personales | Personal projects</p>
+            <p className="text-lg font-semibold underline mb-1">Proyectos personales | Personal projects</p>
 
             {
               personalProjectsInfo.map((pp, index) => (
-                <div key={index} className="flex flex-col gap-2">
-                  <h3><span className="capitalize">{name}</span>: {pp.name}</h3>
+                <div key={index} className="flex flex-col gap-2 mb-2">
+                  <h3 className="underline decoration-3 decoration-[var(--badge-background)]"><span className="capitalize">{name}</span>: {pp.name}</h3>
                   <p><span className="capitalize">{description}</span>: <br /> {pp.description}</p>
                   <p><span className="capitalize">{duration}</span>: {pp.duration}</p>
                   <p><span className="capitalize">{repository}</span>: <a href={pp.repoLink} target="_blank" rel="noopener noreferrer" className="text-[var(--cta-color)] underline">
