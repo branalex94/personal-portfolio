@@ -144,7 +144,7 @@ export default function Home() {
                   }
                   {
                     pp.skillsRequired.length > 0 && (
-                      <div className="flex gap-1">
+                      <div className="flex flex-wrap gap-1">
                         {pp.skillsRequired.map((sr, taskIndex) => (
                           <span key={taskIndex} className="px-2 bg-[var(--badge-background)] text-black rounded-lg inline-block">
                             {sr}

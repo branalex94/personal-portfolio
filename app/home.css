@@ -3,3 +3,9 @@
 section {
     @apply bg-[var(--card-background)] p-4 rounded-md shadow-md;
 }
+
+@media (max-width: 768px) {
+    a {
+        @apply text-wrap break-words;
+    }
+}
