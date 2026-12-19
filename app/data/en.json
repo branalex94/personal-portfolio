@@ -1,0 +1,67 @@
+{
+    "presentationText": "Frontend Developer with over 3 years of experience building enterprise web applications for the financial sector (fintech) with Angular and TypeScript, in a 100% remote setting. Specialized in complex dynamic forms (Reactive Forms, FormArray, ControlValueAccessor), reusable components, reactive programming with RxJS and Angular Signals, and integration with REST APIs. Experience with a SaaS for customer acquisition for credit origination: simulators, document capture with OCR, and automated deployments with Jenkins. ",
+    "educationInfo": [
+        {
+            "institution": "Dr. Manuel Nuñez Tovar",
+            "degree": "Bachelor in social sciences",
+            "location": "Maturín, Venezuela",
+            "duration": "2006 - 2011"
+        }
+    ],
+    "workExperienceInfo": [
+        {
+            "company": "Red 5G SAS",
+            "role": "Jr Frontend Developer",
+            "location": "Barranquilla, Colombia (Remote)",
+            "duration": "2023 - 2026",
+            "tasks": [
+                "Developed features for a SaaS customer acquisition platform for credit origination with Angular, TypeScript, and REST APIs.",
+                "Designed and implemented a financial simulator with multiple information capture flows.",
+                "Participated in the research and implementation of document capture with OCR and Fuzzy Matching, initially implemented for a client.",
+                "Developed reusable components with ControlValueAccessor to centralize document capture and validation.",
+                "Built dynamic forms with Reactive Forms, FormArray, and conditional validations for complex business rules.",
+                "Proposed a model-based structure with mappers that improved code organization and facilitated maintenance.",
+                "Implemented a centralized error handling mechanism that reduced logic duplication between modules.",
+                "Participated in automating Angular deployments to QA and development with Jenkins, reducing each deployment from ~15 to ~5 minutes compared to the manual process (build, commit of the dist and pull via SSH)."
+            ]
+        }
+    ],
+    "personalProjectsInfo": [
+        {
+            "name": "Joblist demo app",
+            "description": "A job listing demo app created with Angular, Spring Boot, PostgreSQL, Docker, and Claude Code for the code. Which was born from the need to create a project to find a solution to the local job search problem, avoiding the informality of Facebook groups as well as evaluating the practicability of allowing Claude to generate 100% of the code as an analytical experiment.",
+            "duration": "2026 - 2026",
+            "repoLink": "https://github.com/branalex94/joblist_demo_app",
+            "siteUrl": "https://joblist-demo-app-frontend-docker.onrender.com/",
+            "skillsRequired": [
+                "Angular",
+                "Java/Spring Boot",
+                "Docker",
+                "PostgreSQL",
+                "Claude code"
+            ]
+        },
+        {
+            "name": "Space shooter game",
+            "description": "A simple space shooting game created in Godot as a learning project",
+            "duration": "2026 - Present",
+            "repoLink": "https://github.com/branalex94/godot_space_shooter_web",
+            "siteUrl": "https://godot-space-shooter-web.onrender.com",
+            "skillsRequired": [
+                "Godot",
+                "GDScript",
+                "HTML5"
+            ]
+        }
+    ],
+    "institution": "institution",
+    "degree": "degree",
+    "location": "location",
+    "duration": "duration",
+    "description": "description",
+    "company": "company",
+    "role": "role",
+    "name": "name",
+    "repository": "repository",
+    "website": "website"
+}

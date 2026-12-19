@@ -1,0 +1,5 @@
+@reference "./globals.css";
+
+section {
+    @apply bg-[var(--card-background)] p-4 rounded-md shadow-md;
+}

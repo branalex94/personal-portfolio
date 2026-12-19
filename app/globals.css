@@ -14,8 +14,11 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
+    --background: #567797;
     --foreground: #ededed;
+    --card-background: #1E293B;
+    --badge-background: #0F766E;
+    --cta-color: #567797;
   }
 }
 
