@@ -1,7 +1,10 @@
 "use client";
 
+import { contactInfo } from "./data/contact";
 import { useDescriptiveText, useEducationInfo, usePersonalProjectsInfo, usePresentationText, useWorkExperienceInfo } from "./data/useTranslation";
 import "./home.css";
+import GithubIcon from "./icons/github";
+import LinkedinIcon from "./icons/linkedin";
 import { useLanguageStore } from "./stores/languageStore";
 
 export default function Home() {
@@ -160,6 +163,23 @@ export default function Home() {
           </article>
 
         </section>
+
+        <footer>
+          <ul className="flex gap-4 items-center">
+            <li>
+              <a href={contactInfo.github} target="_blank" rel="noopener noreferrer">
+                <GithubIcon />
+              </a>
+            </li>
+            <li>
+              <a href={contactInfo.linkedin} target="_blank" rel="noopener noreferrer">
+                <LinkedinIcon props={
+                  {height: "1.5rem"}
+                } />
+              </a>
+            </li>
+          </ul>
+        </footer>
       </main>
     </div>
   );
