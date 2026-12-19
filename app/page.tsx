@@ -1,5 +1,5 @@
 "use client";
-
+import { motion } from "motion/react"
 import { contactInfo } from "./data/contact";
 import { useDescriptiveText, useEducationInfo, usePersonalProjectsInfo, usePresentationText, useWorkExperienceInfo } from "./data/useTranslation";
 import "./home.css";
@@ -25,6 +25,8 @@ export default function Home() {
     repository,
     website
   } = useDescriptiveText();
+
+  const language = useLanguageStore((state) => state.language);
 
   const setLanguage = useLanguageStore(
     (state) => state.setLanguage
@@ -57,7 +59,13 @@ export default function Home() {
         </nav>
       </header>
 
-      <main className="w-full max-w-[40rem] flex flex-col gap-4">
+      <motion.main initial={{
+        opacity: 0,
+        translateX: "-25%"
+      }} animate={{
+        opacity: 1,
+        translateX: 0
+      }} key={language} className="w-full max-w-[40rem] flex flex-col gap-4">
         <section>
           <article>
             <p className="text-lg font-semibold underline">Sobre mi | About me</p>
@@ -180,7 +188,7 @@ export default function Home() {
             </li>
           </ul>
         </footer>
-      </main>
+      </motion.main>
     </div>
   );
 }
